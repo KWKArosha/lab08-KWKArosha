@@ -1,0 +1,276 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px 48px;
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid #d9e2ec;
+  backdrop-filter: blur(14px);
+}
+
+.brand {
+  color: #102a43;
+  font-size: 20px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.navbar ul,
+.footer ul {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.navbar a,
+.footer a {
+  color: #334e68;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navbar a:hover,
+.footer a:hover {
+  color: #0b7285;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+
+.greeting {
+  display: grid;
+  min-height: 420px;
+  place-content: center;
+  padding: 72px 24px;
+  text-align: center;
+  background:
+    linear-gradient(rgba(16, 42, 67, 0.72), rgba(11, 114, 133, 0.62)),
+    url('https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=1600&q=80')
+      center / cover;
+  color: #f8fafc;
+}
+
+.greeting h1 {
+  margin: 8px 0 12px;
+  color: #ffffff;
+  font-size: 56px;
+}
+
+.greeting p {
+  max-width: 680px;
+  margin-inline: auto;
+  color: #e0f2fe;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #0b7285;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.greeting .eyebrow,
+.banner .eyebrow {
+  color: #a5f3fc;
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 44px 48px;
+  background: #123c69;
+  color: #e6f6ff;
+}
+
+.banner h2,
+.section h2 {
+  margin: 0 0 10px;
+  font-size: 32px;
+}
+
+.banner h2 {
+  color: #ffffff;
+}
+
+.banner p {
+  max-width: 720px;
+}
+
+.section {
+  padding: 56px 48px;
+}
+
+.section h2 {
+  color: #102a43;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.card {
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+  box-shadow: 0 14px 30px rgba(16, 42, 67, 0.08);
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.card-content {
+  display: grid;
+  gap: 12px;
+  padding: 20px;
+}
+
+.card h3 {
+  margin: 0;
+  color: #102a43;
+  font-size: 22px;
+}
+
+.card p,
+.testimonial blockquote,
+.footer p {
+  margin: 0;
+  color: #486581;
+}
+
+.button {
+  width: fit-content;
+  border: 0;
+  border-radius: 6px;
+  font-weight: 800;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s,
+    background 0.2s;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 18px rgba(16, 42, 67, 0.16);
+}
+
+.button-primary {
+  background: #f59f00;
+  color: #102a43;
+}
+
+.button-secondary {
+  background: #0b7285;
+  color: #ffffff;
+}
+
+.button-small {
+  padding: 9px 14px;
+  font-size: 14px;
+}
+
+.button-medium {
+  padding: 11px 18px;
+  font-size: 16px;
+}
+
+.button-large {
+  flex: 0 0 auto;
+  padding: 14px 24px;
+  font-size: 17px;
+}
+
+.review-section {
+  background: #f0f7fb;
+}
+
+.testimonial {
+  display: grid;
+  max-width: 760px;
+  gap: 16px;
+  padding: 28px;
+  margin: 24px 0 0;
+  background: #ffffff;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+}
+
+.testimonial img {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial blockquote {
+  font-size: 20px;
+  line-height: 1.55;
+}
+
+.testimonial figcaption {
+  color: #102a43;
+  font-weight: 800;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 26px 48px;
+  background: #102a43;
+}
+
+.footer p,
+.footer a {
+  color: #e6f6ff;
+}
+
+@media (max-width: 760px) {
+  .navbar,
+  .banner,
+  .footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .navbar,
+  .banner,
+  .section,
+  .footer {
+    padding-inline: 22px;
+  }
+
+  .navbar ul,
+  .footer ul {
+    flex-wrap: wrap;
+  }
+
+  .greeting h1 {
+    font-size: 40px;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
