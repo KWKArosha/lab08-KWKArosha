@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">UI testing dashboard</title>
+  <desc id="desc">A checklist dashboard showing completed interface tests.</desc>
+  <rect width="900" height="520" fill="#f0f7fb"/>
+  <rect x="126" y="76" width="648" height="368" rx="28" fill="#ffffff"/>
+  <rect x="176" y="130" width="260" height="32" rx="16" fill="#123c69"/>
+  <rect x="176" y="208" width="548" height="58" rx="16" fill="#e0f2fe"/>
+  <rect x="176" y="300" width="548" height="58" rx="16" fill="#ecfeff"/>
+  <circle cx="218" cy="237" r="20" fill="#0b7285"/>
+  <path d="m208 236 8 8 16-18" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+  <circle cx="218" cy="329" r="20" fill="#f59f00"/>
+  <path d="m208 328 8 8 16-18" fill="none" stroke="#102a43" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+  <rect x="266" y="224" width="300" height="20" rx="10" fill="#486581"/>
+  <rect x="266" y="316" width="360" height="20" rx="10" fill="#486581"/>
+</svg>

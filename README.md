@@ -1,18 +1,62 @@
-Application Frameworks Lab-08
+# SE3040 Application Frameworks - Lab 08
 
-# React + Vite
+React JS Lab 01 completed using Vite and React.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Completed Requirements
 
-Currently, two official plugins are available:
+- Created a React project using Vite.
+- Changed the Vite development server port to `3000`.
+- Removed the default Vite starter UI.
+- Added the requested React components.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Exercises
 
-## React Compiler
+### Exercise 01
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Created a `Greeting` component.
+- Displayed the greeting message `Hello World!`.
+- Rendered the component in the main app.
 
-## Expanding the ESLint configuration
+### Exercise 02
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Created a `NavBar` component.
+- Added a navigation menu with links to page sections.
+- Rendered the component in the main app.
+
+### Exercise 03
+
+- Created a `Footer` component with copyright text and social links.
+- Created a `Card` component with image, title, and description.
+- Created a reusable `Button` component with variant and size props.
+- Created a `Banner` component with a promotional message and background.
+- Created a `Testimonial` component with quote, name, and photo.
+
+## Project Structure
+
+```text
+src/
+  assets/
+  components/
+    Banner.jsx
+    Button.jsx
+    Card.jsx
+    Footer.jsx
+    Greeting.jsx
+    NavBar.jsx
+    Testimonial.jsx
+  data/
+    services.js
+  App.jsx
+  App.css
+  main.jsx
+  index.css
+```
+
+## Run The Project
+
+```bash
+npm install
+npm run dev
+```
+
+Open `http://localhost:3000/` in the browser.

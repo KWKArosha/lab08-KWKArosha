@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Web design preview</title>
+  <desc id="desc">A stylized web design layout on a laptop screen.</desc>
+  <rect width="900" height="520" fill="#e0f2fe"/>
+  <rect x="120" y="72" width="660" height="376" rx="24" fill="#102a43"/>
+  <rect x="156" y="118" width="588" height="280" rx="12" fill="#ffffff"/>
+  <rect x="188" y="150" width="186" height="24" rx="12" fill="#0b7285"/>
+  <rect x="188" y="198" width="250" height="132" rx="14" fill="#f59f00"/>
+  <rect x="474" y="198" width="226" height="32" rx="16" fill="#d9e2ec"/>
+  <rect x="474" y="252" width="188" height="24" rx="12" fill="#bcccdc"/>
+  <rect x="474" y="300" width="138" height="40" rx="20" fill="#0b7285"/>
+  <rect x="300" y="448" width="300" height="26" rx="13" fill="#486581"/>
+</svg>

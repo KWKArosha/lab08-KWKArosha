@@ -54,8 +54,7 @@ main {
   text-align: center;
   background:
     linear-gradient(rgba(16, 42, 67, 0.72), rgba(11, 114, 133, 0.62)),
-    url('https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=1600&q=80')
-      center / cover;
+    url('./assets/hero.png') center / cover;
   color: #f8fafc;
 }
 
@@ -91,7 +90,9 @@ main {
   justify-content: space-between;
   gap: 28px;
   padding: 44px 48px;
-  background: #123c69;
+  background:
+    linear-gradient(110deg, rgba(18, 60, 105, 0.96), rgba(11, 114, 133, 0.9)),
+    url('./assets/react-development.svg') center / cover;
   color: #e6f6ff;
 }
 

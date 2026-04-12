@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
+  <title id="title">Customer profile photo</title>
+  <desc id="desc">A simple illustrated customer profile photo.</desc>
+  <rect width="400" height="400" rx="200" fill="#dff6ff"/>
+  <circle cx="200" cy="148" r="76" fill="#123c69"/>
+  <circle cx="200" cy="132" r="56" fill="#f7c59f"/>
+  <path d="M126 342c18-72 54-108 74-108s56 36 74 108" fill="#0b7285"/>
+  <path d="M122 154c10-66 48-100 92-88 38 10 56 44 64 88-44-8-86-28-118-60-8 28-20 48-38 60Z" fill="#102a43"/>
+</svg>
